@@ -93,6 +93,8 @@ CHANNELS = [
     {"label": "Mahaa News",     "handle": "@mahaanews",        "id": "UCDKjhgRoPF1CQk7HluMz23A"},
     {"label": "ETV Andhra",     "handle": "@etvandhrapradesh", "id": None},
     {"label": "HMTV",           "handle": "@hmtvlive",         "id": "UCNZOrs1QBt8cJnv9ud96qRA"},
+    {"label": "SumanTV",       "handle": "@SumanTVChannel",   "id": None},
+    {"label": "BigTV telugu live",       "handle": "@BIGTVTeluguLive",   "id": None},
 ]
 
 BREAKING_KEYWORDS = [
